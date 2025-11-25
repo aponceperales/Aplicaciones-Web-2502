@@ -1,0 +1,6 @@
+@KgToLbConverter_HostAddress = http://localhost:5185
+
+GET {{KgToLbConverter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

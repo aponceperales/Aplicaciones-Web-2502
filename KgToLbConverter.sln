@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KgToLbConverter", "KgToLbConverter\KgToLbConverter.csproj", "{A79B4D8B-976E-4C68-8B83-46043580D01E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KgToLbConverter.Tests", "KgToLbConverter.Tests\KgToLbConverter.Tests.csproj", "{28704FCA-E794-49B6-9AB5-651431F8948B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A79B4D8B-976E-4C68-8B83-46043580D01E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A79B4D8B-976E-4C68-8B83-46043580D01E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A79B4D8B-976E-4C68-8B83-46043580D01E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A79B4D8B-976E-4C68-8B83-46043580D01E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{28704FCA-E794-49B6-9AB5-651431F8948B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28704FCA-E794-49B6-9AB5-651431F8948B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28704FCA-E794-49B6-9AB5-651431F8948B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28704FCA-E794-49B6-9AB5-651431F8948B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

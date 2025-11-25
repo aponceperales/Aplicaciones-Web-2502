@@ -1,0 +1,161 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Universidad\\5 Ciclo\\Aplicaciones Web\\Retos\\RetoSemana14\\KgToLbConverter\\KgToLbConverter.Tests\\KgToLbConverter.Tests.csproj": {}
+  },
+  "projects": {
+    "C:\\Universidad\\5 Ciclo\\Aplicaciones Web\\Retos\\RetoSemana14\\KgToLbConverter\\KgToLbConverter.Tests\\KgToLbConverter.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Universidad\\5 Ciclo\\Aplicaciones Web\\Retos\\RetoSemana14\\KgToLbConverter\\KgToLbConverter.Tests\\KgToLbConverter.Tests.csproj",
+        "projectName": "KgToLbConverter.Tests",
+        "projectPath": "C:\\Universidad\\5 Ciclo\\Aplicaciones Web\\Retos\\RetoSemana14\\KgToLbConverter\\KgToLbConverter.Tests\\KgToLbConverter.Tests.csproj",
+        "packagesPath": "C:\\Users\\ponce\\.nuget\\packages\\",
+        "outputPath": "C:\\Universidad\\5 Ciclo\\Aplicaciones Web\\Retos\\RetoSemana14\\KgToLbConverter\\KgToLbConverter.Tests\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ponce\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Universidad\\5 Ciclo\\Aplicaciones Web\\Retos\\RetoSemana14\\KgToLbConverter\\KgToLbConverter\\KgToLbConverter.csproj": {
+                "projectPath": "C:\\Universidad\\5 Ciclo\\Aplicaciones Web\\Retos\\RetoSemana14\\KgToLbConverter\\KgToLbConverter\\KgToLbConverter.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.12.0, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.2, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.8.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Universidad\\5 Ciclo\\Aplicaciones Web\\Retos\\RetoSemana14\\KgToLbConverter\\KgToLbConverter\\KgToLbConverter.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Universidad\\5 Ciclo\\Aplicaciones Web\\Retos\\RetoSemana14\\KgToLbConverter\\KgToLbConverter\\KgToLbConverter.csproj",
+        "projectName": "KgToLbConverter",
+        "projectPath": "C:\\Universidad\\5 Ciclo\\Aplicaciones Web\\Retos\\RetoSemana14\\KgToLbConverter\\KgToLbConverter\\KgToLbConverter.csproj",
+        "packagesPath": "C:\\Users\\ponce\\.nuget\\packages\\",
+        "outputPath": "C:\\Universidad\\5 Ciclo\\Aplicaciones Web\\Retos\\RetoSemana14\\KgToLbConverter\\KgToLbConverter\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ponce\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
